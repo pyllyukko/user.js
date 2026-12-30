@@ -553,6 +553,7 @@ For more information, see [CONTRIBUTING](https://github.com/pyllyukko/user.js/bl
 * [Unique Machine](http://www.uniquemachine.org/)
 * [Firefox Addon Detector](https://thehackerblog.com/addon_scanner/) [[1](https://thehackerblog.com/dirty-browser-enumeration-tricks-using-chrome-and-about-to-detect-firefox-plugins/)]
 * [AudioContext Fingerprint Test Page](https://audiofingerprint.openwpm.com/)
+* [WeThePurple Browser Privacy Check](https://wethepurple.org/browser-privacy-check) (shows what any page can read about your browser: screen, languages, time zone, cookies, Do Not Track and Global Privacy Control)
 * [Evercookie](https://samy.pl/evercookie/)
 * [WebRTC Test Landing Page](https://mozilla.github.io/webrtc-landing/)
 * [getUserMedia Test Page](https://mozilla.github.io/webrtc-landing/gum_test.html)
